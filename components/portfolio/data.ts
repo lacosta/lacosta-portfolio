@@ -6,7 +6,7 @@ export interface ProjectLink {
 }
 
 export interface Project {
-  slug: "mockadabra" | "orbit-finance" | "ani-studio" | "gitlands";
+  slug: "mockadabra" | "caelo-finance" | "ani-studio" | "gitlands";
   number: string;
   title: string;
   shortTitle: string;
@@ -29,7 +29,7 @@ export interface Project {
 }
 
 const MOCKADABRA_STORE_URL: string =
-  "https://chromewebstore.google.com/detail/mockadabra-api-mocking-re/jchfebdkfiognkefhfpmiimancglfiid";
+  "https://chromewebstore.google.com/detail/mockadabra-api-mocking-re/adgcjoalakjmjofmkjgfgpakmnecdigb";
 const MOCKADABRA_SITE_URL: string = "https://mockadabra.com/";
 
 export const projects: readonly Project[] = [
@@ -65,48 +65,63 @@ export const projects: readonly Project[] = [
     ],
   },
   {
-    slug: "orbit-finance",
+    slug: "caelo-finance",
     number: "02",
-    title: "ORBIT Finance",
-    shortTitle: "ORBIT",
-    kind: "fintech",
-    status: { label: "In development · private build", tone: "development" },
+    title: "Caelo",
+    shortTitle: "Caelo",
+    kind: "personal finance",
+    status: { label: "Live · Restricted acccess", tone: "live" },
     tagline: "Personal finance, from accounts to goals.",
     summary:
-      "Accounts, transactions, budgets, analytics and goals, with an AI-powered assistant.",
-    features: ["accounts", "transactions", "budgets", "analytics", "goals"],
+      "A personal finance platform for managing accounts, transactions, budgets, debts, goals and analytics, with an AI-powered financial assistant",
+    features: [
+      "accounts",
+      "transactions",
+      "budgets",
+      "debts",
+      "goals",
+      "analytics",
+      "AI assistant",
+    ],
     tags: ["React", "TypeScript", "React Router", "SCSS Modules", "i18next"],
     cover: {
-      src: "/projects/orbit-finance/cover.webp",
-      alt: "ORBIT Finance promotional cover showing a financial dashboard and financial assistant.",
+      src: "/projects/caelo-finance/cover.webp",
+      alt: "Caelo promotional cover showing a financial dashboard and financial assistant.",
       width: 1200,
       height: 900,
       background: "#e9e6ef",
       position: "50% 55%",
     },
-    links: [],
-    note: "Private build — no public link yet",
+    links: [
+      {
+        label: "caelo-mu.vercel.app",
+        href: "https://caelo-mu.vercel.app/login",
+        description:
+          "Live application with restricted access, currently available to a limited group of users.",
+      },
+    ],
+    note: "Restricted access",
   },
   {
     slug: "ani-studio",
     number: "03",
     title: "Ani Studio",
     shortTitle: "Ani Studio",
-    kind: "commerce · learning",
-    status: { label: "In development · public preview", tone: "development" },
-    tagline: "Handmade products, personalized creations and a creative school.",
+    kind: "creative commerce",
+    status: { label: "Live · Public", tone: "live" },
+    tagline: "Handmade pieces, created with intention.",
     summary:
-      "Handmade products, personalized creations and a creative school in one platform.",
+      "A creative studio showcasing handmade embroidery, finished pieces and personalized commissions through an elegant online experience.",
     features: [
-      "shop",
-      "customization",
+      "product catalog",
+      "custom creations",
       "personalized orders",
-      "online courses",
+      "multilingual experience",
     ],
     tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Stripe"],
     cover: {
       src: "/projects/ani-studio/cover.webp",
-      alt: "Ani Studio promotional cover showing embroidery products, product customization, and an online craft course.",
+      alt: "Ani Studio promotional cover showing handmade embroidery products and personalized creations.",
       width: 1200,
       height: 900,
       background: "#eedcc5",
@@ -117,10 +132,10 @@ export const projects: readonly Project[] = [
         label: "anistudio.store",
         href: "https://anistudio.store/",
         description:
-          "Public coming-soon website; the full platform is still in development.",
+          "Live website showcasing handmade embroidery and personalized creations.",
       },
     ],
-    note: "Coming-soon site",
+    note: "Live site",
   },
   {
     slug: "gitlands",
@@ -148,7 +163,12 @@ export const projects: readonly Project[] = [
       background: "#0e3b40",
       position: "50% 30%",
     },
-    links: [{ label: "Play GitLands", href: "https://gitlands-adventure.vercel.app/" }],
+    links: [
+      {
+        label: "Play GitLands",
+        href: "https://gitlands-adventure.vercel.app/",
+      },
+    ],
   },
 ];
 
